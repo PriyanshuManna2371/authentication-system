@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+}
+
+nav {
+  background: #222;
+  padding: 15px;
+  color: white;
+}
+
+nav h2 {
+  display: inline;
+  margin-right: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+.nav-user { margin-left: 20px; }
+.nav-button { background: #ef4444; color: white; border: 0; border-radius: 5px; }
+
+.page {
+  width: 80%;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.cards div {
+  padding: 20px;
+  background: #eee;
+  width: 150px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.task {
+  border: 1px solid #ddd;
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+button {
+  padding: 8px 15px;
+  margin: 8px;
+  cursor: pointer;
+}
+
+input,
+select {
+  padding: 10px;
+  margin: 8px;
+  width: 250px;
+}
+
+.auth-page { max-width: 520px; }
+.auth-page form { display: flex; flex-direction: column; }
+.auth-page input[type="text"], .auth-page input[type="password"] { width: 100%; box-sizing: border-box; }
+.remember { margin: 8px; }
+.remember input { width: auto; }
+.password-strength { margin: 8px; }
+.form-error { color: #b91c1c; }
+
+@media (max-width: 650px) {
+  nav h2, nav a, .nav-user { display: block; margin: 8px 0; }
+  .page { width: auto; margin: 15px; }
+  input, select { width: 90%; }
+}
